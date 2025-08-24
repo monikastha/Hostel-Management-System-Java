@@ -3,6 +3,7 @@ import Auth.LoginForm;
 public class  Main {
     public static void main(String[] args) {
         new LoginForm();
+        System.out.println("Hello")
     }
 
 }
